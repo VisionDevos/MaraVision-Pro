@@ -1,0 +1,33 @@
+Mara Vision Pro — End-User License Agreement (Freeware)
+
+Copyright (c) 2026 Mara Vision Pro. All rights reserved.
+
+1. Grant of License
+You are granted a free, non-exclusive, non-transferable license to download,
+install, and use Mara Vision Pro (the "Software") for personal, non-commercial
+purposes.
+
+2. Restrictions
+You may not copy, modify, adapt, translate, merge, publish, distribute,
+sublicense, rent, lease, or sell the Software, or create derivative works
+based on it, without prior written permission from the copyright holder.
+You may not reverse engineer, decompile, or disassemble the Software, except
+to the extent strictly permitted by applicable law or by the licenses of
+included third-party open-source libraries (such as LGPL v3).
+
+3. Ownership
+The Software is licensed, not sold. All rights, title, and interest in and to
+the Software remain with the copyright holder.
+
+4. Third-Party Components
+The Software uses or downloads separate third-party libraries and engines
+(such as PySide6, psutil, nvidia-ml-py, FFmpeg, Real-ESRGAN, Waifu2x, and
+RIFE), which remain the property of their respective authors and are governed
+by their own original licenses.
+
+5. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM THE USE OF THE SOFTWARE.
