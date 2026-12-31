@@ -1,4 +1,6 @@
-# Mara Vision Pro
+<img width="1262" height="828" alt="VisionDevos" src="https://github.com/user-attachments/assets/e6bf2581-b78e-42b8-a6fa-426579031f43" /># Mara Vision Pro
+
+VisionDevos.png
 
 Настольное приложение для Windows (64-bit) для локального улучшения видео с помощью **Real-ESRGAN**, **Waifu2x**, **RIFE** и **FFmpeg** (интерфейс на `PySide6`).
 
