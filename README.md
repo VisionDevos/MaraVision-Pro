@@ -1,4 +1,4 @@
-<img width="1262" height="828" alt="VisionDevos" src="https://github.com/user-attachments/assets/e6bf2581-b78e-42b8-a6fa-426579031f43" /># Mara Vision Pro
+# Mara Vision Pro
 
 [![Скачать для Windows](https://img.shields.io/badge/Download-Windows_64--bit-2ea44f?style=for-the-badge)](https://github.com/VisionDevos/MaraVision-Pro/releases/latest)
 
